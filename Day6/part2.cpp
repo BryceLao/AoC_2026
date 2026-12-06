@@ -68,8 +68,8 @@ int main() {
 
     vector<pair<ll,ll>> bottoms;
     for (int i = 0; i < corners.size(); ++i) {
-        for (int j = i + 1; j < corners.size(); ++j) {
-            if (distances[i][corners[j]] == 40) {
+        for (int j = 0; j < corners.size(); ++j) {
+            if (i != j && distances[i][corners[j]] == 40) {
                 bottoms.emplace_back(i, j);
             }
         }
